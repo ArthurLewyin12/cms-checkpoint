@@ -1,0 +1,13 @@
+{
+  "name": "cms-checkpoint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EduCMS, a MERN content management system deployed on Vercel",
+  "scripts": {
+    "install:all": "npm ci --prefix server && npm ci --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client && node scripts/copy-build.js",
+    "start": "npm start --prefix server"
+  }
+}
